@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #2b2b2b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 360px;
+}
+
+.display {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+    text-align: right;
+    padding-right: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #000;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+/* Button Colors */
+button {
+    padding: 15px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Number buttons - blue */
+.number-btn {
+    background-color: #4a90e2;
+    color: #fff;
+}
+
+/* Operator buttons - orange */
+.operator-btn {
+    background-color: #f5a623;
+    color: #fff;
+}
+
+/* Function buttons - gray */
+.function-btn {
+    background-color: #9b9b9b;
+    color: #fff;
+}
+
+/* Scientific buttons - green */
+.scientific-btn {
+    background-color: #7ed321;
+    color: #fff;
+}
+
+/* Equals button - red */
+.equals-btn {
+    background-color: #d0021b;
+    color: #fff;
+}
+
+/* Hover effects */
+button:hover {
+    filter: brightness(1.2);
+}
